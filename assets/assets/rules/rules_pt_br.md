@@ -227,6 +227,14 @@ Total = (soma das 5 linhas × multiplicadores) + Sequências + Fullens + Poker
 
 Vence o jogador com a **maior pontuação total**.
 
+#### 7.1 Partida por pontos (opcional)
+
+Na tela inicial você pode ativar **Jogo por pontos** e escolher uma meta entre **450 e 1200 pontos** (padrão 700). É uma partida mais rápida:
+
+- Quando, no fim de um turno, algum jogador tiver **atingido a meta**, a rodada **é completada**: jogam os demais jogadores dessa rodada, até o último. Assim todos terminam com o **mesmo número de turnos**.
+- No fim dessa rodada vence quem tiver a **maior pontuação total** — não necessariamente quem chegou primeiro à meta.
+- Em caso de **empate**, joga-se uma rodada extra só entre os empatados, até haver vencedor.
+- Se o jogo terminar pela regra normal (6 das 7 linhas fechadas) antes de alguém chegar à meta, termina normalmente.
 ---
 
 ### 8. Resumo Visual

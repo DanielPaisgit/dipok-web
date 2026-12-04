@@ -268,6 +268,14 @@ Total = (soma das 5 linhas de figura × multiplicadores) + Sequências + Fullens
 
 Vence o jogador com a **maior pontuação total**.
 
+#### 7.1 Jogo por pontos (opcional)
+
+No ecrã inicial podes ativar **Jogo por pontos** e escolher um alvo entre **450 e 1200 pontos** (por omissão 700). É uma partida mais rápida:
+
+- Quando, no fim de um turno, algum jogador tiver **atingido o alvo**, a ronda **completa-se**: jogam os restantes jogadores dessa ronda, até ao último. Assim todos terminam com o **mesmo número de turnos**.
+- No fim dessa ronda vence quem tiver a **maior pontuação total** — não necessariamente quem chegou primeiro ao alvo.
+- Em caso de **empate**, joga-se uma ronda extra só entre os empatados, até haver vencedor.
+- Se o jogo terminar pela regra normal (6 das 7 linhas fechadas) antes de alguém chegar ao alvo, termina normalmente.
 ---
 
 ### 8. Resumo Visual

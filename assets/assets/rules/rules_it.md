@@ -233,6 +233,14 @@ Totale = (somma delle 5 righe × moltiplicatori) + Sequenze + Full House + Poker
 
 Vince il giocatore con il **punteggio totale più alto**.
 
+#### 7.1 Partita a punti (opzionale)
+
+Nella schermata iniziale puoi attivare **Partita a punti** e scegliere un obiettivo tra **450 e 1200 punti** (700 di default). È una partita più veloce:
+
+- Quando, alla fine di un turno, un giocatore ha **raggiunto l'obiettivo**, il giro **viene completato**: giocano gli altri giocatori di quel giro, fino all'ultimo. Così tutti finiscono con lo **stesso numero di turni**.
+- Alla fine di quel giro vince chi ha il **punteggio totale più alto** — non necessariamente chi ha raggiunto per primo l'obiettivo.
+- In caso di **pareggio**, si gioca un giro extra solo tra i giocatori a pari punti, finché c'è un vincitore.
+- Se la partita finisce per la regola normale (6 righe su 7 chiuse) prima che qualcuno raggiunga l'obiettivo, finisce normalmente.
 ---
 
 ### 8. Riepilogo Visivo

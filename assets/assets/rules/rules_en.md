@@ -268,6 +268,14 @@ Total = (sum of the 5 figure rows × multipliers) + Sequences + Full Houses + Po
 
 The player with the **highest total score** wins.
 
+#### 7.1 Points game (optional)
+
+On the start screen you can turn on **Points game** and pick a target between **450 and 1200 points** (700 by default). It's a quicker game:
+
+- When, at the end of a turn, any player has **reached the target**, the round **is completed**: the remaining players of that round play, up to the last one. So everyone ends with the **same number of turns**.
+- At the end of that round, the player with the **highest total score** wins — not necessarily whoever reached the target first.
+- If there's a **tie**, an extra round is played only between the tied players, until there's a winner.
+- If the game ends by the normal rule (6 of the 7 rows closed) before anyone reaches the target, it ends normally.
 ---
 
 ### 8. Visual Summary

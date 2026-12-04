@@ -237,6 +237,14 @@ Total = (suma de las 5 filas × multiplicadores) + Escaleras + Full House + Pók
 
 Gana el jugador con la **puntuación total más alta**.
 
+#### 7.1 Partida por puntos (opcional)
+
+En la pantalla inicial puedes activar **Partida por puntos** y elegir un objetivo entre **450 y 1200 puntos** (700 por defecto). Es una partida más rápida:
+
+- Cuando, al final de un turno, algún jugador ha **alcanzado el objetivo**, la ronda **se completa**: juegan los demás jugadores de esa ronda, hasta el último. Así todos terminan con el **mismo número de turnos**.
+- Al final de esa ronda gana quien tenga la **mayor puntuación total**, no necesariamente quien llegó primero al objetivo.
+- En caso de **empate**, se juega una ronda extra solo entre los empatados, hasta que haya ganador.
+- Si el juego termina por la regla normal (6 de las 7 filas cerradas) antes de que alguien llegue al objetivo, termina normalmente.
 ---
 
 ### 8. Resumen Visual

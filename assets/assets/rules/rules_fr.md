@@ -231,6 +231,14 @@ Total = (somme des 5 lignes × multiplicateurs) + Séquences + Full Houses + Pok
 
 Le joueur avec le **score total le plus élevé** remporte la partie.
 
+#### 7.1 Partie aux points (optionnel)
+
+Sur l'écran d'accueil, tu peux activer **Partie aux points** et choisir un objectif entre **450 et 1200 points** (700 par défaut). C'est une partie plus rapide :
+
+- Quand, à la fin d'un tour, un joueur a **atteint l'objectif**, le tour de table **est complété** : les autres joueurs de ce tour jouent, jusqu'au dernier. Ainsi tout le monde finit avec le **même nombre de tours**.
+- À la fin de ce tour de table, le gagnant est celui qui a le **plus haut score total** — pas forcément celui qui a atteint l'objectif en premier.
+- En cas d'**égalité**, un tour supplémentaire est joué uniquement entre les ex æquo, jusqu'à ce qu'il y ait un gagnant.
+- Si la partie se termine par la règle normale (6 des 7 lignes fermées) avant que quelqu'un atteigne l'objectif, elle se termine normalement.
 ---
 
 ### 8. Résumé Visuel

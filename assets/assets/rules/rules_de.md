@@ -233,6 +233,14 @@ Gesamt = (Summe der 5 Linien × Multiplikatoren) + Sequenzen + Full Houses + Pok
 
 Der Spieler mit der **höchsten Gesamtpunktzahl** gewinnt.
 
+#### 7.1 Spiel auf Punkte (optional)
+
+Auf dem Startbildschirm kannst du **Spiel auf Punkte** aktivieren und ein Ziel zwischen **450 und 1200 Punkten** wählen (Standard 700). Das ist ein schnelleres Spiel:
+
+- Hat am Ende eines Zuges ein Spieler **das Ziel erreicht**, wird die Runde **zu Ende gespielt**: Die übrigen Spieler dieser Runde sind noch dran, bis zum letzten. So haben alle **gleich viele Züge**.
+- Am Ende dieser Runde gewinnt, wer die **höchste Gesamtpunktzahl** hat — nicht unbedingt, wer das Ziel zuerst erreicht hat.
+- Bei **Gleichstand** wird eine Extrarunde nur zwischen den Gleichplatzierten gespielt, bis es einen Sieger gibt.
+- Endet das Spiel nach der normalen Regel (6 von 7 Linien geschlossen), bevor jemand das Ziel erreicht, endet es ganz normal.
 ---
 
 ### 8. Visuelle Übersicht
