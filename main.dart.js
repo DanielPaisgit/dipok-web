@@ -9687,7 +9687,7 @@ this.b=b
 this.c=c},
 aNA(a,b){var s
 if(!a)return b
-if(b.Cg()<0.2)return B.P0
+if(b.Cg()<0.05)return B.P0
 s=A.D(b,B.t,0.4)
 s.toString
 return s},
@@ -52642,7 +52642,7 @@ s=A.dV(n*0.14)
 l=r.e?0.5:1
 return A.dm(q,A.Uc(r.ac7(p),l),B.cr,q,q,new A.cS(m,q,k,s,q,q,B.ar),n,q,q,q,n)},
 ac7(a){var s,r=this,q=null,p=r.f*0.57
-switch(r.c.a){case 0:s=A.hN(A.af("\u2660",q,q,q,q,A.fq(q,q,A.aNA(a,B.qG),q,q,q,q,q,q,q,q,p,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q),q,q)
+switch(r.c.a){case 0:s=A.hN(A.af("\u2660",q,q,q,q,A.fq(q,q,A.aNA(a,B.qG),q,q,q,q,q,"DiceSymbols",q,q,p,q,q,q,q,q,!0,q,q,q,q,q,q,q,q),q,q),q,q)
 break
 case 1:s=r.HF(a,B.Q0,"\u265a",p)
 break
@@ -52656,12 +52656,12 @@ case 5:s=r.Vy(a,"\u2663",B.qG,B.Zm)
 break
 default:s=q}return s},
 HF(a,b,c,d){var s=null,r=A.aNA(a,b),q=r.fH(a?0.1:0.06)
-return A.dm(s,A.hN(A.af(c,s,s,s,s,A.fq(s,s,r,s,s,s,s,s,s,s,s,d,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),s,s),B.C,q,s,s,s,s,s,s,s)},
+return A.dm(s,A.hN(A.af(c,s,s,s,s,A.fq(s,s,r,s,s,s,s,s,"DiceSymbols",s,s,d,s,s,s,s,s,!0,s,s,s,s,s,s,s,s),s,s),s,s),B.C,q,s,s,s,s,s,s,s)},
 Vy(a,b,c,d){return A.aiU(new A.acx(d,b,A.aNA(a,c)))}}
 A.acx.prototype={
 $2(a,b){var s,r,q,p,o,n,m,l=null,k=b.b,j=b.d,i=k*0.18,h=A.b([],t.p)
 for(s=this.a,r=s.length,q=i/2,p=this.b,o=this.c,n=0;n<r;++n){m=s[n]
-h.push(new A.oi(m.a*k-q,m.b*j-q,l,l,l,l,new A.cX(i,i,new A.Q2(A.af(p,l,l,l,l,new A.p(!0,o,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l),l,l),l),l),l))}return A.k2(B.d9,h,B.a5,B.c5,l)},
+h.push(new A.oi(m.a*k-q,m.b*j-q,l,l,l,l,new A.cX(i,i,new A.Q2(A.af(p,l,l,l,l,new A.p(!0,o,l,"DiceSymbols",l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l,l),l,l),l),l),l))}return A.k2(B.d9,h,B.a5,B.c5,l)},
 $S:420}
 A.KJ.prototype={
 c3(){this.cT()
